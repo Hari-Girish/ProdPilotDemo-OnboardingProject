@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Maya Torres portrait</title>
+  <desc id="desc">Stylized portrait avatar for Maya Torres.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe2dc"/>
+      <stop offset="1" stop-color="#fff3cf"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="80" fill="url(#bg)"/>
+  <path d="M42 83c-4-35 14-55 39-55s43 20 39 55c-4 33-20 45-39 45s-35-12-39-45z" fill="#40302a"/>
+  <circle cx="80" cy="73" r="34" fill="#a96f49"/>
+  <path d="M45 140c7-26 23-42 35-42s28 16 35 42" fill="#0f766e"/>
+  <path d="M51 70c18-2 34-10 47-25 7 6 12 14 15 25-7-24-22-36-43-34-18 2-30 15-19 34z" fill="#40302a"/>
+  <circle cx="68" cy="76" r="4" fill="#1f2933"/>
+  <circle cx="92" cy="76" r="4" fill="#1f2933"/>
+  <path d="M68 91c9 7 18 7 27 0" fill="none" stroke="#704631" stroke-width="4" stroke-linecap="round"/>
+</svg>

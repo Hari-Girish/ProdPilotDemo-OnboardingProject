@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Sarah Mitchell portrait</title>
+  <desc id="desc">Stylized portrait avatar for Sarah Mitchell.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="80" fill="url(#bg)"/>
+  <circle cx="80" cy="71" r="34" fill="#e0a983"/>
+  <path d="M44 140c8-29 24-43 36-43s28 14 36 43" fill="#d95b43"/>
+  <path d="M47 75c-3-30 15-48 35-48 23 0 38 18 33 51-12-22-39-29-68-3z" fill="#72513f"/>
+  <circle cx="68" cy="76" r="4" fill="#1f2933"/>
+  <circle cx="93" cy="76" r="4" fill="#1f2933"/>
+  <path d="M68 91c8 7 18 7 26 0" fill="none" stroke="#8c5f49" stroke-width="4" stroke-linecap="round"/>
+</svg>
