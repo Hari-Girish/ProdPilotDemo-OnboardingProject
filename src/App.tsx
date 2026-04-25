@@ -1,3 +1,4 @@
+import { useState } from "react";
 import {
   CheckCircle2,
   ClipboardList,
@@ -9,6 +10,7 @@ import {
   ShieldCheck,
   Zap,
 } from "lucide-react";
+import Dashboard from "./Dashboard";
 
 const FEATURES = [
   {
@@ -45,6 +47,12 @@ const STATS = [
 ];
 
 export default function App() {
+  const [showDashboard, setShowDashboard] = useState(false);
+
+  if (showDashboard) {
+    return <Dashboard onBack={() => setShowDashboard(false)} />;
+  }
+
   return (
     <div className="min-h-screen bg-white text-gray-900 font-sans">
       {/* Nav */}
@@ -60,6 +68,12 @@ export default function App() {
             <a href="#features" className="hover:text-gray-900 transition-colors">Features</a>
             <a href="#stats" className="hover:text-gray-900 transition-colors">Results</a>
             <a href="#cta" className="hover:text-gray-900 transition-colors">Get started</a>
+            <button
+              onClick={() => setShowDashboard(true)}
+              className="hover:text-gray-900 transition-colors"
+            >
+              Dashboard
+            </button>
           </nav>
           <button className="bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors">
             Request access
